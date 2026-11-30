@@ -3,21 +3,21 @@
   "company": "Salesforce, Inc.",
   "sector": "Technology",
   "price": {
-    "current": 198.21,
-    "open": 197.53,
-    "high": 200.39,
-    "low": 196.65,
-    "previous_close": 197.21,
-    "change_pct": 0.51,
-    "market_cap": 163126837248
+    "current": 193.56,
+    "open": 196.08,
+    "high": 197.9,
+    "low": 193.54,
+    "previous_close": 198.21,
+    "change_pct": -2.35,
+    "market_cap": 159299878912
   },
   "trade_parameters": {
-    "buy_above": 198.21,
+    "buy_above": 193.56,
     "stop_loss": 179.92,
-    "take_profit": 324.35,
-    "expected_move": "\u00b163.64%",
-    "expected_move_dollars": "\u00b1$126.14",
-    "risk_reward": 6.9,
+    "take_profit": 270.13,
+    "expected_move": "\u00b139.56%",
+    "expected_move_dollars": "\u00b1$76.57",
+    "risk_reward": 5.61,
     "support_levels": [
       241.33,
       235.6,
@@ -28,17 +28,17 @@
       234.36,
       239.45
     ],
-    "expected_return_pct": 63.64,
-    "max_drawdown_pct": -9.23
+    "expected_return_pct": 39.56,
+    "max_drawdown_pct": -7.05
   },
   "scores": {
-    "technical": 74,
+    "technical": 71,
     "fundamental": 77,
-    "options": 70,
+    "options": 37,
     "sentiment": 70,
     "historical": 67.9,
     "macro": 20,
-    "overall": 69.8
+    "overall": 62.3
   },
   "historical_score_breakdown": {
     "simple": 63,
@@ -48,32 +48,32 @@
   },
   "technical": {
     "trend": {
-      "ema_20": 206.21,
-      "sma_50": 225.0,
-      "sma_100": 215.03,
-      "sma_200": 197.28,
+      "ema_20": 205.0,
+      "sma_50": 224.11,
+      "sma_100": 215.35,
+      "sma_200": 197.33,
       "price_above_20_ema": "False",
       "price_above_50_sma": "False",
-      "price_above_200_sma": "True",
+      "price_above_200_sma": "False",
       "golden_cross": false,
       "death_cross": false
     },
     "momentum": {
-      "rsi_14": 37.71,
-      "macd": -10.8174,
-      "macd_signal": -10.0018,
-      "macd_histogram": -0.8156,
-      "stochastic_rsi": 100.0,
-      "adx": 50.57,
+      "rsi_14": 33.84,
+      "macd": -10.4747,
+      "macd_signal": -10.0964,
+      "macd_histogram": -0.3783,
+      "stochastic_rsi": 82.35,
+      "adx": 50.68,
       "momentum_score": "weak"
     },
     "volume": {
       "obv_trend": "up",
-      "volume_trend": "below_avg"
+      "volume_trend": "above_avg"
     },
     "volatility": {
-      "historical_volatility_20": 46.95,
-      "historical_volatility_60": 39.44
+      "historical_volatility_20": 47.31,
+      "historical_volatility_60": 39.02
     },
     "price_structure": {
       "resistance": [
@@ -86,11 +86,11 @@
         235.6,
         229.81
       ],
-      "high_20d": 234.62,
+      "high_20d": 234.36,
       "high_30d": 252.42,
       "high_52w": 267.8,
-      "distance_to_resistance_pct": 10.99,
-      "distance_to_support_pct": 9.23,
+      "distance_to_resistance_pct": 13.66,
+      "distance_to_support_pct": 7.05,
       "nearest_resistance": 220.0,
       "nearest_support": 179.92
     }
@@ -107,30 +107,30 @@
     "cash": 11402999808,
     "total_debt": 42375999488,
     "net_cash": -30972999680,
-    "forward_pe": 12.36,
-    "peg_ratio": 0.49,
-    "ev_ebitda": 14.98,
-    "price_to_sales": 3.71
+    "forward_pe": 12.07,
+    "peg_ratio": 0.52,
+    "ev_ebitda": 15.05,
+    "price_to_sales": 3.63
   },
   "options": {
-    "implied_volatility": 2.2199,
-    "put_call_ratio": 0.55,
-    "call_volume": 3185,
-    "put_volume": 1750,
-    "call_open_interest": 10722,
-    "put_open_interest": 8226,
-    "expected_move": 126.14,
-    "expected_move_pct": 63.64,
+    "implied_volatility": 1.3797,
+    "put_call_ratio": 1.49,
+    "call_volume": 6180,
+    "put_volume": 9230,
+    "call_open_interest": 12486,
+    "put_open_interest": 12986,
+    "expected_move": 76.56,
+    "expected_move_pct": 39.56,
     "atm_straddle_price": null,
-    "skew": "mild_call_skew",
-    "gamma_exposure": "positive",
+    "skew": "mild_put_skew",
+    "gamma_exposure": "neutral",
     "unusual_activity": "True"
   },
   "analyst": {
     "buy_ratings": 53,
     "hold_ratings": 0,
     "sell_ratings": 0,
-    "avg_price_target": 282.37,
+    "avg_price_target": 281.71,
     "target_high": 475.0,
     "target_low": 165.0,
     "target_median": 280.0,
@@ -1002,12 +1002,12 @@
   },
   "market_regime": {
     "sp500_trend": "bearish",
-    "sp500_price": 728.32,
-    "sp500_change_pct": 1.62,
+    "sp500_price": 732.92,
+    "sp500_change_pct": 0.63,
     "nasdaq_trend": "bearish",
-    "nasdaq_price": 650.99,
-    "nasdaq_change_pct": 2.69,
-    "vix": 23.81,
+    "nasdaq_price": 658.15,
+    "nasdaq_change_pct": 1.1,
+    "vix": 21.96,
     "vix_trend": "rising",
     "market_regime": "neutral",
     "risk_level": "moderate",
@@ -1020,13 +1020,13 @@
       "confidence": 0.0,
       "sp500_trend": "bearish",
       "nasdaq_trend": "bearish",
-      "vix": 23.81,
+      "vix": 21.96,
       "market_regime": "neutral"
     }
   },
   "decision": "AVOID",
-  "decision_rationale": "solid fundamentals, favorable risk/reward ratio of 6.9:1",
+  "decision_rationale": "solid fundamentals, favorable risk/reward ratio of 5.61:1",
   "earnings_date": "2026-12-02",
-  "days_until_earnings": 5,
+  "days_until_earnings": 2,
   "earnings_time": "unknown"
 }

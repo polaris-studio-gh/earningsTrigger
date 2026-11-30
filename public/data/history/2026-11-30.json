@@ -1,0 +1,179 @@
+{
+  "run_date": "2026-11-30",
+  "run_time": "22:52:11 UTC",
+  "market_summary": {
+    "sp500_trend": "bearish",
+    "sp500_price": 732.92,
+    "sp500_change_pct": 0.63,
+    "nasdaq_trend": "bearish",
+    "nasdaq_price": 658.15,
+    "nasdaq_change_pct": 1.1,
+    "vix": 21.96,
+    "vix_trend": "rising",
+    "market_regime": "neutral",
+    "risk_level": "moderate",
+    "sector_leadership": [],
+    "macro_events": [],
+    "breadth": "weak"
+  },
+  "earnings_universe": [
+    {
+      "ticker": "AVGO",
+      "company": "Broadcom Inc.",
+      "earnings_date": "2026-12-09",
+      "days_until_earnings": 9,
+      "time": "unknown",
+      "sector": "Technology",
+      "price": 324.3,
+      "scores": {
+        "technical": 70,
+        "fundamental": 93,
+        "options": 47,
+        "sentiment": 70,
+        "historical": 84.9,
+        "macro": 20,
+        "overall": 69.7
+      },
+      "decision": "AVOID"
+    },
+    {
+      "ticker": "MRVL",
+      "company": "Marvell Technology, Inc.",
+      "earnings_date": "2026-12-01",
+      "days_until_earnings": 1,
+      "time": "unknown",
+      "sector": "Technology",
+      "price": 144.93,
+      "scores": {
+        "technical": 72,
+        "fundamental": 77,
+        "options": 70,
+        "sentiment": 70,
+        "historical": 56.0,
+        "macro": 20,
+        "overall": 67.4
+      },
+      "decision": "AVOID"
+    },
+    {
+      "ticker": "ORCL",
+      "company": "Oracle Corporation",
+      "earnings_date": "2026-12-14",
+      "days_until_earnings": 14,
+      "time": "unknown",
+      "sector": "Technology",
+      "price": 110.44,
+      "scores": {
+        "technical": 63,
+        "fundamental": 78,
+        "options": 70,
+        "sentiment": 70,
+        "historical": 71.0,
+        "macro": 20,
+        "overall": 67.2
+      },
+      "decision": "AVOID"
+    },
+    {
+      "ticker": "TCOM",
+      "company": "Trip.com Group Limited",
+      "earnings_date": "2026-12-01",
+      "days_until_earnings": 1,
+      "time": "unknown",
+      "sector": "Consumer Cyclical",
+      "price": 41.24,
+      "scores": {
+        "technical": 74,
+        "fundamental": 83,
+        "options": 47,
+        "sentiment": 70,
+        "historical": 70.7,
+        "macro": 20,
+        "overall": 66.8
+      },
+      "decision": "AVOID"
+    },
+    {
+      "ticker": "COST",
+      "company": "Costco Wholesale Corporation",
+      "earnings_date": "2026-12-10",
+      "days_until_earnings": 10,
+      "time": "unknown",
+      "sector": "Consumer Defensive",
+      "price": 1079.73,
+      "scores": {
+        "technical": 94,
+        "fundamental": 48,
+        "options": 42,
+        "sentiment": 70,
+        "historical": 56.3,
+        "macro": 20,
+        "overall": 62.6
+      },
+      "decision": "AVOID"
+    },
+    {
+      "ticker": "CRM",
+      "company": "Salesforce, Inc.",
+      "earnings_date": "2026-12-02",
+      "days_until_earnings": 2,
+      "time": "unknown",
+      "sector": "Technology",
+      "price": 193.56,
+      "scores": {
+        "technical": 71,
+        "fundamental": 77,
+        "options": 37,
+        "sentiment": 70,
+        "historical": 67.9,
+        "macro": 20,
+        "overall": 62.3
+      },
+      "decision": "AVOID"
+    },
+    {
+      "ticker": "ADBE",
+      "company": "Adobe Inc.",
+      "earnings_date": "2026-12-09",
+      "days_until_earnings": 9,
+      "time": "unknown",
+      "sector": "Technology",
+      "price": 226.43,
+      "scores": {
+        "technical": 68,
+        "fundamental": 76,
+        "options": 55,
+        "sentiment": 47,
+        "historical": 54.7,
+        "macro": 20,
+        "overall": 60.5
+      },
+      "decision": "AVOID"
+    },
+    {
+      "ticker": "LULU",
+      "company": "lululemon athletica inc.",
+      "earnings_date": "2026-12-08",
+      "days_until_earnings": 8,
+      "time": "unknown",
+      "sector": "Consumer Cyclical",
+      "price": 101.06,
+      "scores": {
+        "technical": 55,
+        "fundamental": 63,
+        "options": 70,
+        "sentiment": 47,
+        "historical": 64.0,
+        "macro": 20,
+        "overall": 58.4
+      },
+      "decision": "AVOID"
+    }
+  ],
+  "top_picks": [],
+  "watchlist": [],
+  "watchlist_changes": {
+    "added": [],
+    "removed": []
+  }
+}

@@ -3,190 +3,190 @@
   "company": "Oracle Corporation",
   "sector": "Technology",
   "price": {
-    "current": 157.75,
-    "open": 158.38,
-    "high": 159.22,
-    "low": 156.31,
-    "previous_close": 161.63,
-    "change_pct": -2.4,
-    "market_cap": 454394314752
+    "current": 110.44,
+    "open": 108.23,
+    "high": 111.75,
+    "low": 108.12,
+    "previous_close": 107.13,
+    "change_pct": 3.09,
+    "market_cap": 344319688704
   },
   "trade_parameters": {
-    "buy_above": 157.75,
-    "stop_loss": 139.72,
-    "take_profit": 161.93,
-    "expected_move": "\u00b12.65%",
-    "expected_move_dollars": "\u00b1$4.18",
-    "risk_reward": 0.23,
+    "buy_above": 110.44,
+    "stop_loss": 99.34,
+    "take_profit": 143.05,
+    "expected_move": "\u00b129.53%",
+    "expected_move_dollars": "\u00b1$32.61",
+    "risk_reward": 2.94,
     "support_levels": [
-      139.72,
-      138.72,
-      137.43
+      138.49,
+      134.16,
+      131.1
     ],
     "resistance_levels": [
-      128.84,
-      148.35,
-      148.55
+      118.7,
+      129.85,
+      130.77
     ],
-    "expected_return_pct": 2.65,
-    "max_drawdown_pct": -11.43
+    "expected_return_pct": 29.53,
+    "max_drawdown_pct": -10.05
   },
   "scores": {
-    "technical": 100,
-    "fundamental": 86,
-    "options": 62,
+    "technical": 63,
+    "fundamental": 78,
+    "options": 70,
     "sentiment": 70,
-    "historical": 73.4,
-    "macro": 60,
-    "overall": 80.6
+    "historical": 71.0,
+    "macro": 20,
+    "overall": 67.2
   },
   "historical_score_breakdown": {
-    "simple": 72,
+    "simple": 64,
     "deep": 74,
-    "merged": 73.4,
+    "merged": 71.0,
     "has_deep": true
   },
   "technical": {
     "trend": {
-      "ema_20": 150.7,
-      "sma_50": 140.56,
-      "sma_100": 163.9,
-      "sma_200": 167.07,
-      "price_above_20_ema": "True",
-      "price_above_50_sma": "True",
+      "ema_20": 116.01,
+      "sma_50": 128.36,
+      "sma_100": 134.42,
+      "sma_200": 151.09,
+      "price_above_20_ema": "False",
+      "price_above_50_sma": "False",
       "price_above_200_sma": "False",
       "golden_cross": false,
       "death_cross": false
     },
     "momentum": {
-      "rsi_14": 64.39,
-      "macd": 4.0885,
-      "macd_signal": 2.7254,
-      "macd_histogram": 1.3631,
-      "stochastic_rsi": 85.93,
-      "adx": 18.4,
-      "momentum_score": "strong"
+      "rsi_14": 43.15,
+      "macd": -6.2627,
+      "macd_signal": -5.822,
+      "macd_histogram": -0.4407,
+      "stochastic_rsi": 60.5,
+      "adx": 25.22,
+      "momentum_score": "weak"
     },
     "volume": {
-      "obv_trend": "up",
+      "obv_trend": "down",
       "volume_trend": "below_avg"
     },
     "volatility": {
-      "historical_volatility_20": 45.54,
-      "historical_volatility_60": 55.36
+      "historical_volatility_20": 87.43,
+      "historical_volatility_60": 69.22
     },
     "price_structure": {
       "resistance": [
-        128.84,
-        148.35,
-        148.55
+        118.7,
+        129.85,
+        130.77
       ],
       "support": [
-        139.72,
-        138.72,
-        137.43
+        138.49,
+        134.16,
+        131.1
       ],
-      "high_20d": 170.7,
-      "high_30d": 170.7,
-      "high_52w": 341.82,
-      "distance_to_resistance_pct": 116.69,
-      "distance_to_support_pct": 11.43,
-      "nearest_resistance": 341.82,
-      "nearest_support": 139.72
+      "high_20d": 130.77,
+      "high_30d": 148.48,
+      "high_52w": 248.46,
+      "distance_to_resistance_pct": 7.48,
+      "distance_to_support_pct": 10.05,
+      "nearest_resistance": 118.7,
+      "nearest_support": 99.34
     }
   },
   "fundamentals": {
     "revenue_growth_yoy": 17.35,
     "eps_growth_yoy": 34.33,
-    "gross_margin": 65.82,
-    "operating_margin": 36.2,
-    "net_margin": 25.37,
-    "roe": 53.38,
-    "debt_to_equity": 388.87,
-    "current_ratio": 1.11,
-    "cash": 31893999616,
-    "total_debt": 167431995392,
-    "net_cash": -135537995776,
-    "forward_pe": 14.38,
-    "peg_ratio": 0.9,
-    "ev_ebitda": 19.89,
-    "price_to_sales": 6.75
+    "gross_margin": 63.96,
+    "operating_margin": 34.27,
+    "net_margin": 26.36,
+    "roe": 41.19,
+    "debt_to_equity": 251.72,
+    "current_ratio": 1.17,
+    "cash": 37077000192,
+    "total_debt": 169142992896,
+    "net_cash": -132065992704,
+    "forward_pe": 9.99,
+    "peg_ratio": 2.58,
+    "ev_ebitda": 13.4,
+    "price_to_sales": 4.8
   },
   "options": {
-    "implied_volatility": 0.0924,
-    "put_call_ratio": 0.84,
-    "call_volume": 58496,
-    "put_volume": 49406,
-    "call_open_interest": 124920,
-    "put_open_interest": 98348,
-    "expected_move": 4.18,
-    "expected_move_pct": 2.65,
+    "implied_volatility": 1.0302,
+    "put_call_ratio": 0.45,
+    "call_volume": 29900,
+    "put_volume": 13510,
+    "call_open_interest": 55733,
+    "put_open_interest": 51543,
+    "expected_move": 32.62,
+    "expected_move_pct": 29.53,
     "atm_straddle_price": null,
-    "skew": "mild_put_skew",
-    "gamma_exposure": "neutral",
+    "skew": "mild_call_skew",
+    "gamma_exposure": "positive",
     "unusual_activity": "True"
   },
   "analyst": {
-    "buy_ratings": 42,
+    "buy_ratings": 40,
     "hold_ratings": 0,
     "sell_ratings": 0,
-    "avg_price_target": 241.43,
+    "avg_price_target": 236.18,
     "target_high": 400.0,
     "target_low": 110.0,
-    "target_median": 239.5,
-    "consensus_trend": "buy",
+    "target_median": 225.0,
+    "consensus_trend": "strong_buy",
     "recent_upgrades": [],
     "recent_downgrades": [],
-    "number_of_analysts": 42
+    "number_of_analysts": 40
   },
   "historical_earnings": {
-    "avg_move_pct": 3.35,
-    "median_move_pct": 3.45,
+    "avg_move_pct": 3.7,
+    "median_move_pct": 4.06,
     "largest_upside_pct": 7.69,
     "largest_downside_pct": -6.23,
-    "avg_1d_return": 0.07,
-    "gap_up_pct": 87.5,
-    "gap_down_pct": 12.5,
+    "avg_1d_return": -0.49,
+    "gap_up_pct": 75.0,
+    "gap_down_pct": 25.0,
     "recent_moves": [
+      {
+        "date": "2026-09-10",
+        "gap_pct": -5.9,
+        "day_return_pct": -3.65,
+        "pre_close": 149.73,
+        "post_open": 140.9,
+        "post_close": 144.26
+      },
       {
         "date": "2026-06-10",
         "gap_pct": 0.49,
         "day_return_pct": 0.02,
-        "pre_close": 183.46,
-        "post_open": 184.37,
-        "post_close": 183.49
+        "pre_close": 182.79,
+        "post_open": 183.69,
+        "post_close": 182.82
       },
       {
         "date": "2026-03-10",
         "gap_pct": 0.94,
         "day_return_pct": -2.43,
-        "pre_close": 161.99,
-        "post_open": 163.52,
-        "post_close": 158.06
+        "pre_close": 161.39,
+        "post_open": 162.92,
+        "post_close": 157.47
       },
       {
         "date": "2025-12-10",
         "gap_pct": -1.25,
         "day_return_pct": -4.47,
-        "pre_close": 196.95,
-        "post_open": 194.49,
-        "post_close": 188.16
+        "pre_close": 196.22,
+        "post_open": 193.78,
+        "post_close": 187.46
       },
       {
         "date": "2025-09-09",
         "gap_pct": 0.61,
         "day_return_pct": -6.23,
-        "pre_close": 324.63,
-        "post_open": 326.62,
-        "post_close": 304.39
-      },
-      {
-        "date": "2025-06-11",
-        "gap_pct": 0.86,
-        "day_return_pct": 7.69,
-        "pre_close": 197.19,
-        "post_open": 198.89,
-        "post_close": 212.34
+        "pre_close": 323.43,
+        "post_open": 325.41,
+        "post_close": 303.27
       }
     ],
     "num_periods_analyzed": 8
@@ -999,32 +999,32 @@
     "bearish_signals": 0
   },
   "market_regime": {
-    "sp500_trend": "neutral",
-    "sp500_price": 758.36,
-    "sp500_change_pct": -0.53,
-    "nasdaq_trend": "neutral",
-    "nasdaq_price": 709.16,
-    "nasdaq_change_pct": -1.0,
-    "vix": 17.74,
+    "sp500_trend": "bearish",
+    "sp500_price": 732.92,
+    "sp500_change_pct": 0.63,
+    "nasdaq_trend": "bearish",
+    "nasdaq_price": 658.15,
+    "nasdaq_change_pct": 1.1,
+    "vix": 21.96,
     "vix_trend": "rising",
     "market_regime": "neutral",
     "risk_level": "moderate",
     "sector_leadership": [],
     "macro_events": [],
-    "breadth": "healthy",
-    "macro_score": 60,
+    "breadth": "weak",
+    "macro_score": 20,
     "regime_assessment": {
       "regime": "unfavorable",
-      "confidence": 25.0,
-      "sp500_trend": "neutral",
-      "nasdaq_trend": "neutral",
-      "vix": 17.74,
+      "confidence": 0.0,
+      "sp500_trend": "bearish",
+      "nasdaq_trend": "bearish",
+      "vix": 21.96,
       "market_regime": "neutral"
     }
   },
-  "decision": "BUY",
-  "decision_rationale": "strong technical uptrend, solid fundamentals",
-  "earnings_date": "2026-09-10",
-  "days_until_earnings": 0,
+  "decision": "AVOID",
+  "decision_rationale": "solid fundamentals, favorable risk/reward ratio of 2.94:1",
+  "earnings_date": "2026-12-14",
+  "days_until_earnings": 14,
   "earnings_time": "unknown"
 }
