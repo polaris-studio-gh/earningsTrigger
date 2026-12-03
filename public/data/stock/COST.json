@@ -3,21 +3,21 @@
   "company": "Costco Wholesale Corporation",
   "sector": "Consumer Defensive",
   "price": {
-    "current": 1079.73,
-    "open": 1096.0,
-    "high": 1096.8,
-    "low": 1079.13,
-    "previous_close": 1097.81,
-    "change_pct": -1.65,
-    "market_cap": 478460051456
+    "current": 1090.29,
+    "open": 1083.27,
+    "high": 1094.04,
+    "low": 1078.19,
+    "previous_close": 1077.06,
+    "change_pct": 1.23,
+    "market_cap": 483139518464
   },
   "trade_parameters": {
-    "buy_above": 1079.73,
+    "buy_above": 1090.29,
     "stop_loss": 1053.55,
-    "take_profit": 1303.67,
-    "expected_move": "\u00b120.74%",
-    "expected_move_dollars": "\u00b1$223.94",
-    "risk_reward": 8.55,
+    "take_profit": 1218.4,
+    "expected_move": "\u00b111.75%",
+    "expected_move_dollars": "\u00b1$128.11",
+    "risk_reward": 3.49,
     "support_levels": [
       1053.55,
       952.13,
@@ -28,17 +28,17 @@
       904.31,
       979.37
     ],
-    "expected_return_pct": 20.74,
-    "max_drawdown_pct": -2.42
+    "expected_return_pct": 11.75,
+    "max_drawdown_pct": -3.37
   },
   "scores": {
-    "technical": 94,
+    "technical": 92,
     "fundamental": 48,
-    "options": 42,
-    "sentiment": 70,
+    "options": 55,
+    "sentiment": 55,
     "historical": 56.3,
-    "macro": 20,
-    "overall": 62.6
+    "macro": 55,
+    "overall": 64.9
   },
   "historical_score_breakdown": {
     "simple": 50,
@@ -48,10 +48,10 @@
   },
   "technical": {
     "trend": {
-      "ema_20": 1054.02,
-      "sma_50": 979.85,
-      "sma_100": 944.58,
-      "sma_200": 952.85,
+      "ema_20": 1059.46,
+      "sma_50": 988.27,
+      "sma_100": 948.39,
+      "sma_200": 953.86,
       "price_above_20_ema": "True",
       "price_above_50_sma": "True",
       "price_above_200_sma": "True",
@@ -59,21 +59,21 @@
       "death_cross": false
     },
     "momentum": {
-      "rsi_14": 65.73,
-      "macd": 30.745,
-      "macd_signal": 32.1942,
-      "macd_histogram": -1.4493,
+      "rsi_14": 62.4,
+      "macd": 28.1526,
+      "macd_signal": 30.8563,
+      "macd_histogram": -2.7037,
       "stochastic_rsi": 0.0,
-      "adx": 53.66,
+      "adx": 50.84,
       "momentum_score": "strong"
     },
     "volume": {
       "obv_trend": "down",
-      "volume_trend": "above_avg"
+      "volume_trend": "below_avg"
     },
     "volatility": {
-      "historical_volatility_20": 22.55,
-      "historical_volatility_60": 19.34
+      "historical_volatility_20": 19.16,
+      "historical_volatility_60": 19.16
     },
     "price_structure": {
       "resistance": [
@@ -89,8 +89,8 @@
       "high_20d": 1101.3,
       "high_30d": 1101.3,
       "high_52w": 1101.3,
-      "distance_to_resistance_pct": 2.0,
-      "distance_to_support_pct": 2.42,
+      "distance_to_resistance_pct": 1.01,
+      "distance_to_support_pct": 3.37,
       "nearest_resistance": 1101.3,
       "nearest_support": 1053.55
     }
@@ -107,34 +107,34 @@
     "cash": 21301000192,
     "total_debt": 10181000192,
     "net_cash": 11120000000,
-    "forward_pe": 43.11,
-    "peg_ratio": 4.03,
-    "ev_ebitda": 33.51,
-    "price_to_sales": 1.58
+    "forward_pe": 43.51,
+    "peg_ratio": 4.0,
+    "ev_ebitda": 33.28,
+    "price_to_sales": 1.59
   },
   "options": {
-    "implied_volatility": 0.7236,
-    "put_call_ratio": 1.86,
-    "call_volume": 4311,
-    "put_volume": 8008,
-    "call_open_interest": 6909,
-    "put_open_interest": 23007,
-    "expected_move": 223.98,
-    "expected_move_pct": 20.74,
+    "implied_volatility": 0.4097,
+    "put_call_ratio": 1.34,
+    "call_volume": 5723,
+    "put_volume": 7693,
+    "call_open_interest": 6535,
+    "put_open_interest": 22294,
+    "expected_move": 128.08,
+    "expected_move_pct": 11.75,
     "atm_straddle_price": null,
     "skew": "mild_put_skew",
     "gamma_exposure": "neutral",
     "unusual_activity": "True"
   },
   "analyst": {
-    "buy_ratings": 36,
+    "buy_ratings": 0,
     "hold_ratings": 0,
     "sell_ratings": 0,
     "avg_price_target": 1087.86,
     "target_high": 1315.0,
     "target_low": 770.0,
     "target_median": 1091.0,
-    "consensus_trend": "buy",
+    "consensus_trend": "none",
     "recent_upgrades": [],
     "recent_downgrades": [],
     "number_of_analysts": 36
@@ -999,32 +999,32 @@
     "bearish_signals": 0
   },
   "market_regime": {
-    "sp500_trend": "bearish",
-    "sp500_price": 732.92,
-    "sp500_change_pct": 0.63,
-    "nasdaq_trend": "bearish",
-    "nasdaq_price": 658.15,
-    "nasdaq_change_pct": 1.1,
-    "vix": 21.96,
+    "sp500_trend": "neutral",
+    "sp500_price": 738.86,
+    "sp500_change_pct": -0.03,
+    "nasdaq_trend": "neutral",
+    "nasdaq_price": 666.26,
+    "nasdaq_change_pct": -0.56,
+    "vix": 20.78,
     "vix_trend": "rising",
     "market_regime": "neutral",
     "risk_level": "moderate",
     "sector_leadership": [],
     "macro_events": [],
-    "breadth": "weak",
-    "macro_score": 20,
+    "breadth": "healthy",
+    "macro_score": 55,
     "regime_assessment": {
       "regime": "unfavorable",
       "confidence": 0.0,
-      "sp500_trend": "bearish",
-      "nasdaq_trend": "bearish",
-      "vix": 21.96,
+      "sp500_trend": "neutral",
+      "nasdaq_trend": "neutral",
+      "vix": 20.78,
       "market_regime": "neutral"
     }
   },
   "decision": "AVOID",
-  "decision_rationale": "strong technical uptrend, favorable risk/reward ratio of 8.55:1",
+  "decision_rationale": "strong technical uptrend, favorable risk/reward ratio of 3.49:1",
   "earnings_date": "2026-12-10",
-  "days_until_earnings": 10,
+  "days_until_earnings": 7,
   "earnings_time": "unknown"
 }
