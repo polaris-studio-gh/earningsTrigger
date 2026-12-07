@@ -1,0 +1,160 @@
+{
+  "run_date": "2026-12-07",
+  "run_time": "23:12:33 UTC",
+  "market_summary": {
+    "sp500_trend": "bearish",
+    "sp500_price": 721.14,
+    "sp500_change_pct": -0.95,
+    "nasdaq_trend": "bearish",
+    "nasdaq_price": 644.16,
+    "nasdaq_change_pct": -1.57,
+    "vix": 23.26,
+    "vix_trend": "rising",
+    "market_regime": "neutral",
+    "risk_level": "moderate",
+    "sector_leadership": [],
+    "macro_events": [],
+    "breadth": "weak"
+  },
+  "earnings_universe": [
+    {
+      "ticker": "AVGO",
+      "company": "Broadcom Inc.",
+      "earnings_date": "2026-12-09",
+      "days_until_earnings": 2,
+      "time": "unknown",
+      "sector": "Technology",
+      "price": 310.22,
+      "scores": {
+        "technical": 74,
+        "fundamental": 62,
+        "options": 70,
+        "sentiment": 70,
+        "historical": 84.9,
+        "macro": 20,
+        "overall": 69.3
+      },
+      "decision": "AVOID"
+    },
+    {
+      "ticker": "ACN",
+      "company": "Accenture plc",
+      "earnings_date": "2026-12-17",
+      "days_until_earnings": 10,
+      "time": "unknown",
+      "sector": "Technology",
+      "price": 247.95,
+      "scores": {
+        "technical": 100,
+        "fundamental": 50,
+        "options": 42,
+        "sentiment": 47,
+        "historical": 65.4,
+        "macro": 20,
+        "overall": 63.9
+      },
+      "decision": "AVOID"
+    },
+    {
+      "ticker": "ORCL",
+      "company": "Oracle Corporation",
+      "earnings_date": "2026-12-14",
+      "days_until_earnings": 7,
+      "time": "unknown",
+      "sector": "Technology",
+      "price": 94.8,
+      "scores": {
+        "technical": 63,
+        "fundamental": 56,
+        "options": 70,
+        "sentiment": 70,
+        "historical": 71.0,
+        "macro": 20,
+        "overall": 62.8
+      },
+      "decision": "AVOID"
+    },
+    {
+      "ticker": "COST",
+      "company": "Costco Wholesale Corporation",
+      "earnings_date": "2026-12-10",
+      "days_until_earnings": 3,
+      "time": "unknown",
+      "sector": "Consumer Defensive",
+      "price": 1096.73,
+      "scores": {
+        "technical": 94,
+        "fundamental": 38,
+        "options": 47,
+        "sentiment": 55,
+        "historical": 56.3,
+        "macro": 20,
+        "overall": 60.1
+      },
+      "decision": "AVOID"
+    },
+    {
+      "ticker": "NKE",
+      "company": "Nike, Inc.",
+      "earnings_date": "2026-12-17",
+      "days_until_earnings": 10,
+      "time": "unknown",
+      "sector": "Consumer Cyclical",
+      "price": 34.19,
+      "scores": {
+        "technical": 53,
+        "fundamental": 45,
+        "options": 70,
+        "sentiment": 47,
+        "historical": 53.5,
+        "macro": 20,
+        "overall": 52.6
+      },
+      "decision": "AVOID"
+    },
+    {
+      "ticker": "LULU",
+      "company": "lululemon athletica inc.",
+      "earnings_date": "2026-12-08",
+      "days_until_earnings": 1,
+      "time": "unknown",
+      "sector": "Consumer Cyclical",
+      "price": 96.89,
+      "scores": {
+        "technical": 55,
+        "fundamental": 63,
+        "options": 37,
+        "sentiment": 47,
+        "historical": 61.6,
+        "macro": 20,
+        "overall": 51.4
+      },
+      "decision": "AVOID"
+    },
+    {
+      "ticker": "ADBE",
+      "company": "Adobe Inc.",
+      "earnings_date": "2026-12-09",
+      "days_until_earnings": 2,
+      "time": "unknown",
+      "sector": "Technology",
+      "price": 214.91,
+      "scores": {
+        "technical": 50,
+        "fundamental": 54,
+        "options": 47,
+        "sentiment": 47,
+        "historical": 54.7,
+        "macro": 20,
+        "overall": 49.1
+      },
+      "decision": "AVOID"
+    }
+  ],
+  "top_picks": [],
+  "watchlist": [],
+  "watchlist_changes": {
+    "added": [],
+    "removed": []
+  }
+}
