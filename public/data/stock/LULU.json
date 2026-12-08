@@ -3,21 +3,21 @@
   "company": "lululemon athletica inc.",
   "sector": "Consumer Cyclical",
   "price": {
-    "current": 96.89,
-    "open": 103.3,
-    "high": 103.3,
-    "low": 96.44,
-    "previous_close": 102.56,
-    "change_pct": -5.53,
-    "market_cap": 11222379520
+    "current": 96.12,
+    "open": 96.45,
+    "high": 98.54,
+    "low": 95.11,
+    "previous_close": 96.89,
+    "change_pct": -0.79,
+    "market_cap": 11133194240
   },
   "trade_parameters": {
-    "buy_above": 96.89,
-    "stop_loss": 96.44,
-    "take_profit": 131.6,
-    "expected_move": "\u00b135.82%",
-    "expected_move_dollars": "\u00b1$34.71",
-    "risk_reward": 77.12,
+    "buy_above": 96.12,
+    "stop_loss": 95.11,
+    "take_profit": 134.61,
+    "expected_move": "\u00b140.04%",
+    "expected_move_dollars": "\u00b1$38.49",
+    "risk_reward": 38.11,
     "support_levels": [
       107.55,
       105.11,
@@ -26,10 +26,10 @@
     "resistance_levels": [
       100.67,
       104.24,
-      108.93
+      105.54
     ],
-    "expected_return_pct": 35.82,
-    "max_drawdown_pct": -0.46
+    "expected_return_pct": 40.04,
+    "max_drawdown_pct": -1.05
   },
   "scores": {
     "technical": 55,
@@ -48,10 +48,10 @@
   },
   "technical": {
     "trend": {
-      "ema_20": 104.1,
-      "sma_50": 102.24,
-      "sma_100": 107.99,
-      "sma_200": 124.28,
+      "ema_20": 103.34,
+      "sma_50": 102.15,
+      "sma_100": 107.78,
+      "sma_200": 123.87,
       "price_above_20_ema": "False",
       "price_above_50_sma": "False",
       "price_above_200_sma": "False",
@@ -59,12 +59,12 @@
       "death_cross": false
     },
     "momentum": {
-      "rsi_14": 38.82,
-      "macd": -0.9114,
-      "macd_signal": 0.059,
-      "macd_histogram": -0.9704,
-      "stochastic_rsi": 23.57,
-      "adx": 11.98,
+      "rsi_14": 39.39,
+      "macd": -1.4193,
+      "macd_signal": -0.2367,
+      "macd_histogram": -1.1827,
+      "stochastic_rsi": 26.95,
+      "adx": 12.69,
       "momentum_score": "weak"
     },
     "volume": {
@@ -72,27 +72,27 @@
       "volume_trend": "above_avg"
     },
     "volatility": {
-      "historical_volatility_20": 48.19,
-      "historical_volatility_60": 44.17
+      "historical_volatility_20": 47.48,
+      "historical_volatility_60": 44.11
     },
     "price_structure": {
       "resistance": [
         100.67,
         104.24,
-        108.93
+        105.54
       ],
       "support": [
         107.55,
         105.11,
         104.03
       ],
-      "high_20d": 114.69,
+      "high_20d": 112.81,
       "high_30d": 114.73,
       "high_52w": 225.98,
-      "distance_to_resistance_pct": 3.9,
-      "distance_to_support_pct": 0.46,
+      "distance_to_resistance_pct": 4.73,
+      "distance_to_support_pct": 1.05,
       "nearest_resistance": 100.67,
-      "nearest_support": 96.44
+      "nearest_support": 95.11
     }
   },
   "fundamentals": {
@@ -107,20 +107,20 @@
     "cash": 1389736960,
     "total_debt": 2141127040,
     "net_cash": -751390080,
-    "forward_pe": 11.42,
-    "peg_ratio": 0.61,
-    "ev_ebitda": 5.08,
-    "price_to_sales": 1.01
+    "forward_pe": 11.33,
+    "peg_ratio": 0.6,
+    "ev_ebitda": 4.82,
+    "price_to_sales": 1.0
   },
   "options": {
-    "implied_volatility": 1.2493,
-    "put_call_ratio": 1.72,
-    "call_volume": 6597,
-    "put_volume": 11318,
-    "call_open_interest": 8056,
-    "put_open_interest": 12754,
-    "expected_move": 34.7,
-    "expected_move_pct": 35.82,
+    "implied_volatility": 1.3966,
+    "put_call_ratio": 1.75,
+    "call_volume": 22092,
+    "put_volume": 38639,
+    "call_open_interest": 11898,
+    "put_open_interest": 18657,
+    "expected_move": 38.49,
+    "expected_move_pct": 40.04,
     "atm_straddle_price": null,
     "skew": "mild_put_skew",
     "gamma_exposure": "neutral",
@@ -1002,12 +1002,12 @@
   },
   "market_regime": {
     "sp500_trend": "bearish",
-    "sp500_price": 721.14,
-    "sp500_change_pct": -0.95,
+    "sp500_price": 724.36,
+    "sp500_change_pct": 0.45,
     "nasdaq_trend": "bearish",
-    "nasdaq_price": 644.16,
-    "nasdaq_change_pct": -1.57,
-    "vix": 23.26,
+    "nasdaq_price": 649.73,
+    "nasdaq_change_pct": 0.86,
+    "vix": 21.83,
     "vix_trend": "rising",
     "market_regime": "neutral",
     "risk_level": "moderate",
@@ -1020,13 +1020,13 @@
       "confidence": 0.0,
       "sp500_trend": "bearish",
       "nasdaq_trend": "bearish",
-      "vix": 23.26,
+      "vix": 21.83,
       "market_regime": "neutral"
     }
   },
   "decision": "AVOID",
-  "decision_rationale": "mixed signals across analysis categories, favorable risk/reward ratio of 77.12:1",
+  "decision_rationale": "mixed signals across analysis categories, favorable risk/reward ratio of 38.11:1",
   "earnings_date": "2026-12-08",
-  "days_until_earnings": 1,
+  "days_until_earnings": 0,
   "earnings_time": "unknown"
 }

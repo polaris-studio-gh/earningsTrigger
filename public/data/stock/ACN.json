@@ -3,21 +3,21 @@
   "company": "Accenture plc",
   "sector": "Technology",
   "price": {
-    "current": 247.95,
-    "open": 260.32,
-    "high": 263.71,
-    "low": 247.76,
-    "previous_close": 256.63,
-    "change_pct": -3.38,
-    "market_cap": 146473353216
+    "current": 251.95,
+    "open": 247.69,
+    "high": 255.95,
+    "low": 246.26,
+    "previous_close": 247.95,
+    "change_pct": 1.61,
+    "market_cap": 148836302848
   },
   "trade_parameters": {
-    "buy_above": 247.95,
+    "buy_above": 259.51,
     "stop_loss": 246.86,
-    "take_profit": 296.97,
-    "expected_move": "\u00b119.77%",
-    "expected_move_dollars": "\u00b1$49.02",
-    "risk_reward": 44.97,
+    "take_profit": 303.7,
+    "expected_move": "\u00b120.54%",
+    "expected_move_dollars": "\u00b1$51.75",
+    "risk_reward": 3.49,
     "support_levels": [
       246.86,
       232.57,
@@ -28,17 +28,17 @@
       225.82,
       245.13
     ],
-    "expected_return_pct": 19.77,
-    "max_drawdown_pct": -0.44
+    "expected_return_pct": 17.03,
+    "max_drawdown_pct": -4.87
   },
   "scores": {
     "technical": 100,
     "fundamental": 50,
-    "options": 42,
+    "options": 75,
     "sentiment": 47,
     "historical": 65.4,
     "macro": 20,
-    "overall": 63.9
+    "overall": 70.5
   },
   "historical_score_breakdown": {
     "simple": 50,
@@ -48,10 +48,10 @@
   },
   "technical": {
     "trend": {
-      "ema_20": 240.79,
-      "sma_50": 232.09,
-      "sma_100": 203.01,
-      "sma_200": 188.09,
+      "ema_20": 241.85,
+      "sma_50": 233.67,
+      "sma_100": 204.11,
+      "sma_200": 188.37,
       "price_above_20_ema": "True",
       "price_above_50_sma": "True",
       "price_above_200_sma": "True",
@@ -59,21 +59,21 @@
       "death_cross": false
     },
     "momentum": {
-      "rsi_14": 50.12,
-      "macd": 2.5429,
-      "macd_signal": 1.6922,
-      "macd_histogram": 0.8508,
-      "stochastic_rsi": 89.81,
-      "adx": 32.02,
+      "rsi_14": 56.35,
+      "macd": 3.152,
+      "macd_signal": 1.9841,
+      "macd_histogram": 1.1679,
+      "stochastic_rsi": 100.0,
+      "adx": 32.62,
       "momentum_score": "strong"
     },
     "volume": {
       "obv_trend": "up",
-      "volume_trend": "above_avg"
+      "volume_trend": "below_avg"
     },
     "volatility": {
-      "historical_volatility_20": 50.19,
-      "historical_volatility_60": 58.57
+      "historical_volatility_20": 49.91,
+      "historical_volatility_60": 57.5
     },
     "price_structure": {
       "resistance": [
@@ -89,8 +89,8 @@
       "high_20d": 265.05,
       "high_30d": 271.76,
       "high_52w": 282.94,
-      "distance_to_resistance_pct": 14.11,
-      "distance_to_support_pct": 0.44,
+      "distance_to_resistance_pct": 12.3,
+      "distance_to_support_pct": 2.02,
       "nearest_resistance": 282.94,
       "nearest_support": 246.86
     }
@@ -107,23 +107,23 @@
     "cash": 12837769216,
     "total_debt": 13396989952,
     "net_cash": -559220736,
-    "forward_pe": 15.61,
-    "peg_ratio": 2.26,
-    "ev_ebitda": 11.46,
-    "price_to_sales": 1.97
+    "forward_pe": 15.88,
+    "peg_ratio": 2.32,
+    "ev_ebitda": 11.08,
+    "price_to_sales": 2.01
   },
   "options": {
-    "implied_volatility": 0.6897,
-    "put_call_ratio": 2.12,
-    "call_volume": 401,
-    "put_volume": 851,
-    "call_open_interest": 4089,
-    "put_open_interest": 3613,
-    "expected_move": 49.03,
-    "expected_move_pct": 19.77,
+    "implied_volatility": 0.7166,
+    "put_call_ratio": 0.68,
+    "call_volume": 818,
+    "put_volume": 558,
+    "call_open_interest": 4107,
+    "put_open_interest": 3832,
+    "expected_move": 51.76,
+    "expected_move_pct": 20.54,
     "atm_straddle_price": null,
-    "skew": "mild_put_skew",
-    "gamma_exposure": "neutral",
+    "skew": "mild_call_skew",
+    "gamma_exposure": "positive",
     "unusual_activity": "True"
   },
   "analyst": {
@@ -1000,12 +1000,12 @@
   },
   "market_regime": {
     "sp500_trend": "bearish",
-    "sp500_price": 721.14,
-    "sp500_change_pct": -0.95,
+    "sp500_price": 724.36,
+    "sp500_change_pct": 0.45,
     "nasdaq_trend": "bearish",
-    "nasdaq_price": 644.16,
-    "nasdaq_change_pct": -1.57,
-    "vix": 23.26,
+    "nasdaq_price": 649.73,
+    "nasdaq_change_pct": 0.86,
+    "vix": 21.83,
     "vix_trend": "rising",
     "market_regime": "neutral",
     "risk_level": "moderate",
@@ -1018,13 +1018,13 @@
       "confidence": 0.0,
       "sp500_trend": "bearish",
       "nasdaq_trend": "bearish",
-      "vix": 23.26,
+      "vix": 21.83,
       "market_regime": "neutral"
     }
   },
-  "decision": "AVOID",
-  "decision_rationale": "strong technical uptrend, favorable risk/reward ratio of 44.97:1",
+  "decision": "WATCH",
+  "decision_rationale": "strong technical uptrend, favorable risk/reward ratio of 3.49:1",
   "earnings_date": "2026-12-17",
-  "days_until_earnings": 10,
+  "days_until_earnings": 9,
   "earnings_time": "unknown"
 }
