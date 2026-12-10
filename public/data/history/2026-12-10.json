@@ -1,0 +1,103 @@
+{
+  "run_date": "2026-12-10",
+  "run_time": "00:18:50 UTC",
+  "market_summary": {
+    "sp500_trend": "bearish",
+    "sp500_price": 724.75,
+    "sp500_change_pct": 0.05,
+    "nasdaq_trend": "bearish",
+    "nasdaq_price": 653.69,
+    "nasdaq_change_pct": 0.61,
+    "vix": 20.73,
+    "vix_trend": "rising",
+    "market_regime": "neutral",
+    "risk_level": "moderate",
+    "sector_leadership": [],
+    "macro_events": [],
+    "breadth": "weak"
+  },
+  "earnings_universe": [
+    {
+      "ticker": "ACN",
+      "company": "Accenture plc",
+      "earnings_date": "2026-12-17",
+      "days_until_earnings": 7,
+      "time": "unknown",
+      "sector": "Technology",
+      "price": 243.7,
+      "scores": {
+        "technical": 100,
+        "fundamental": 50,
+        "options": 37,
+        "sentiment": 47,
+        "historical": 65.4,
+        "macro": 20,
+        "overall": 62.9
+      },
+      "decision": "AVOID"
+    },
+    {
+      "ticker": "ORCL",
+      "company": "Oracle Corporation",
+      "earnings_date": "2026-12-14",
+      "days_until_earnings": 4,
+      "time": "unknown",
+      "sector": "Technology",
+      "price": 99.35,
+      "scores": {
+        "technical": 61,
+        "fundamental": 56,
+        "options": 70,
+        "sentiment": 70,
+        "historical": 71.0,
+        "macro": 20,
+        "overall": 62.1
+      },
+      "decision": "AVOID"
+    },
+    {
+      "ticker": "COST",
+      "company": "Costco Wholesale Corporation",
+      "earnings_date": "2026-12-10",
+      "days_until_earnings": 0,
+      "time": "unknown",
+      "sector": "Consumer Defensive",
+      "price": 1081.25,
+      "scores": {
+        "technical": 94,
+        "fundamental": 38,
+        "options": 37,
+        "sentiment": 55,
+        "historical": 56.3,
+        "macro": 20,
+        "overall": 58.1
+      },
+      "decision": "AVOID"
+    },
+    {
+      "ticker": "NKE",
+      "company": "Nike, Inc.",
+      "earnings_date": "2026-12-17",
+      "days_until_earnings": 7,
+      "time": "unknown",
+      "sector": "Consumer Cyclical",
+      "price": 35.25,
+      "scores": {
+        "technical": 58,
+        "fundamental": 45,
+        "options": 70,
+        "sentiment": 47,
+        "historical": 53.5,
+        "macro": 20,
+        "overall": 54.1
+      },
+      "decision": "AVOID"
+    }
+  ],
+  "top_picks": [],
+  "watchlist": [],
+  "watchlist_changes": {
+    "added": [],
+    "removed": []
+  }
+}
