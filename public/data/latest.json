@@ -1,17 +1,17 @@
 {
-  "run_date": "2026-12-10",
-  "run_time": "00:18:50 UTC",
+  "run_date": "2026-12-11",
+  "run_time": "02:50:51 UTC",
   "market_summary": {
     "sp500_trend": "bearish",
-    "sp500_price": 724.75,
-    "sp500_change_pct": 0.05,
+    "sp500_price": 703.5,
+    "sp500_change_pct": -2.93,
     "nasdaq_trend": "bearish",
-    "nasdaq_price": 653.69,
-    "nasdaq_change_pct": 0.61,
-    "vix": 20.73,
+    "nasdaq_price": 632.6,
+    "nasdaq_change_pct": -3.23,
+    "vix": 26.23,
     "vix_trend": "rising",
-    "market_regime": "neutral",
-    "risk_level": "moderate",
+    "market_regime": "risk_off",
+    "risk_level": "high",
     "sector_leadership": [],
     "macro_events": [],
     "breadth": "weak"
@@ -21,77 +21,58 @@
       "ticker": "ACN",
       "company": "Accenture plc",
       "earnings_date": "2026-12-17",
-      "days_until_earnings": 7,
+      "days_until_earnings": 6,
       "time": "unknown",
       "sector": "Technology",
-      "price": 243.7,
+      "price": 240.05,
       "scores": {
         "technical": 100,
         "fundamental": 50,
-        "options": 37,
+        "options": 63,
         "sentiment": 47,
         "historical": 65.4,
-        "macro": 20,
-        "overall": 62.9
+        "macro": 5,
+        "overall": 67.4
       },
-      "decision": "AVOID"
+      "decision": "WAIT"
     },
     {
       "ticker": "ORCL",
       "company": "Oracle Corporation",
       "earnings_date": "2026-12-14",
-      "days_until_earnings": 4,
+      "days_until_earnings": 3,
       "time": "unknown",
       "sector": "Technology",
-      "price": 99.35,
+      "price": 96.76,
       "scores": {
-        "technical": 61,
+        "technical": 66,
         "fundamental": 56,
         "options": 70,
         "sentiment": 70,
-        "historical": 71.0,
-        "macro": 20,
-        "overall": 62.1
+        "historical": 69.5,
+        "macro": 5,
+        "overall": 62.7
       },
-      "decision": "AVOID"
-    },
-    {
-      "ticker": "COST",
-      "company": "Costco Wholesale Corporation",
-      "earnings_date": "2026-12-10",
-      "days_until_earnings": 0,
-      "time": "unknown",
-      "sector": "Consumer Defensive",
-      "price": 1081.25,
-      "scores": {
-        "technical": 94,
-        "fundamental": 38,
-        "options": 37,
-        "sentiment": 55,
-        "historical": 56.3,
-        "macro": 20,
-        "overall": 58.1
-      },
-      "decision": "AVOID"
+      "decision": "WAIT"
     },
     {
       "ticker": "NKE",
       "company": "Nike, Inc.",
       "earnings_date": "2026-12-17",
-      "days_until_earnings": 7,
+      "days_until_earnings": 6,
       "time": "unknown",
       "sector": "Consumer Cyclical",
-      "price": 35.25,
+      "price": 34.09,
       "scores": {
-        "technical": 58,
+        "technical": 70,
         "fundamental": 45,
-        "options": 70,
+        "options": 37,
         "sentiment": 47,
         "historical": 53.5,
-        "macro": 20,
-        "overall": 54.1
+        "macro": 5,
+        "overall": 50.4
       },
-      "decision": "AVOID"
+      "decision": "WAIT"
     }
   ],
   "top_picks": [],
