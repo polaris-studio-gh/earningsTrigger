@@ -1,14 +1,14 @@
 {
-  "run_date": "2026-12-12",
-  "run_time": "02:46:30 UTC",
+  "run_date": "2026-12-15",
+  "run_time": "06:57:48 UTC",
   "market_summary": {
     "sp500_trend": "bearish",
-    "sp500_price": 705.29,
-    "sp500_change_pct": 0.25,
+    "sp500_price": 697.43,
+    "sp500_change_pct": -1.11,
     "nasdaq_trend": "bearish",
-    "nasdaq_price": 640.57,
-    "nasdaq_change_pct": 1.26,
-    "vix": 23.25,
+    "nasdaq_price": 631.8,
+    "nasdaq_change_pct": -1.37,
+    "vix": 24.61,
     "vix_trend": "rising",
     "market_regime": "neutral",
     "risk_level": "moderate",
@@ -21,37 +21,18 @@
       "ticker": "ACN",
       "company": "Accenture plc",
       "earnings_date": "2026-12-17",
-      "days_until_earnings": 5,
-      "time": "unknown",
-      "sector": "Technology",
-      "price": 238.93,
-      "scores": {
-        "technical": 83,
-        "fundamental": 50,
-        "options": 70,
-        "sentiment": 47,
-        "historical": 65.4,
-        "macro": 20,
-        "overall": 64.4
-      },
-      "decision": "AVOID"
-    },
-    {
-      "ticker": "ORCL",
-      "company": "Oracle Corporation",
-      "earnings_date": "2026-12-14",
       "days_until_earnings": 2,
       "time": "unknown",
       "sector": "Technology",
-      "price": 97.18,
+      "price": 233.94,
       "scores": {
-        "technical": 68,
-        "fundamental": 56,
-        "options": 47,
-        "sentiment": 70,
-        "historical": 69.5,
+        "technical": 80,
+        "fundamental": 50,
+        "options": 88,
+        "sentiment": 47,
+        "historical": 65.4,
         "macro": 20,
-        "overall": 59.4
+        "overall": 67.1
       },
       "decision": "AVOID"
     },
@@ -59,18 +40,18 @@
       "ticker": "NKE",
       "company": "Nike, Inc.",
       "earnings_date": "2026-12-17",
-      "days_until_earnings": 5,
+      "days_until_earnings": 2,
       "time": "unknown",
       "sector": "Consumer Cyclical",
-      "price": 34.16,
+      "price": 34.52,
       "scores": {
-        "technical": 70,
+        "technical": 65,
         "fundamental": 45,
-        "options": 47,
+        "options": 91,
         "sentiment": 47,
         "historical": 53.5,
         "macro": 20,
-        "overall": 53.1
+        "overall": 60.4
       },
       "decision": "AVOID"
     }

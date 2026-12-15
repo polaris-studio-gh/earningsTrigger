@@ -1,0 +1,65 @@
+{
+  "run_date": "2026-12-15",
+  "run_time": "06:57:48 UTC",
+  "market_summary": {
+    "sp500_trend": "bearish",
+    "sp500_price": 697.43,
+    "sp500_change_pct": -1.11,
+    "nasdaq_trend": "bearish",
+    "nasdaq_price": 631.8,
+    "nasdaq_change_pct": -1.37,
+    "vix": 24.61,
+    "vix_trend": "rising",
+    "market_regime": "neutral",
+    "risk_level": "moderate",
+    "sector_leadership": [],
+    "macro_events": [],
+    "breadth": "weak"
+  },
+  "earnings_universe": [
+    {
+      "ticker": "ACN",
+      "company": "Accenture plc",
+      "earnings_date": "2026-12-17",
+      "days_until_earnings": 2,
+      "time": "unknown",
+      "sector": "Technology",
+      "price": 233.94,
+      "scores": {
+        "technical": 80,
+        "fundamental": 50,
+        "options": 88,
+        "sentiment": 47,
+        "historical": 65.4,
+        "macro": 20,
+        "overall": 67.1
+      },
+      "decision": "AVOID"
+    },
+    {
+      "ticker": "NKE",
+      "company": "Nike, Inc.",
+      "earnings_date": "2026-12-17",
+      "days_until_earnings": 2,
+      "time": "unknown",
+      "sector": "Consumer Cyclical",
+      "price": 34.52,
+      "scores": {
+        "technical": 65,
+        "fundamental": 45,
+        "options": 91,
+        "sentiment": 47,
+        "historical": 53.5,
+        "macro": 20,
+        "overall": 60.4
+      },
+      "decision": "AVOID"
+    }
+  ],
+  "top_picks": [],
+  "watchlist": [],
+  "watchlist_changes": {
+    "added": [],
+    "removed": []
+  }
+}
