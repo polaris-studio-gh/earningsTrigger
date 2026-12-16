@@ -3,21 +3,21 @@
   "company": "Nike, Inc.",
   "sector": "Consumer Cyclical",
   "price": {
-    "current": 34.52,
-    "open": 34.65,
-    "high": 35.14,
-    "low": 34.15,
-    "previous_close": 34.16,
-    "change_pct": 1.05,
-    "market_cap": 51272859648
+    "current": NaN,
+    "open": NaN,
+    "high": NaN,
+    "low": NaN,
+    "previous_close": 34.52,
+    "change_pct": NaN,
+    "market_cap": 50203435008
   },
   "trade_parameters": {
-    "buy_above": 35.43,
+    "buy_above": NaN,
     "stop_loss": 32.52,
-    "take_profit": 37.86,
-    "expected_move": "\u00b19.69%",
-    "expected_move_dollars": "\u00b1$3.34",
-    "risk_reward": 0.84,
+    "take_profit": NaN,
+    "expected_move": "\u00b171.74%",
+    "expected_move_dollars": "\u00b1$nan",
+    "risk_reward": 0,
     "support_levels": [
       37.53,
       37.51,
@@ -28,17 +28,17 @@
       36.26,
       36.32
     ],
-    "expected_return_pct": 6.87,
-    "max_drawdown_pct": -8.21
+    "expected_return_pct": NaN,
+    "max_drawdown_pct": NaN
   },
   "scores": {
-    "technical": 65,
+    "technical": 47,
     "fundamental": 45,
-    "options": 91,
+    "options": 70,
     "sentiment": 47,
     "historical": 53.5,
-    "macro": 20,
-    "overall": 60.4
+    "macro": 40,
+    "overall": 51.8
   },
   "historical_score_breakdown": {
     "simple": 50,
@@ -49,9 +49,9 @@
   "technical": {
     "trend": {
       "ema_20": 35.27,
-      "sma_50": 36.17,
-      "sma_100": 37.22,
-      "sma_200": 41.1,
+      "sma_50": NaN,
+      "sma_100": NaN,
+      "sma_200": NaN,
       "price_above_20_ema": "False",
       "price_above_50_sma": "False",
       "price_above_200_sma": "False",
@@ -59,21 +59,21 @@
       "death_cross": false
     },
     "momentum": {
-      "rsi_14": 55.54,
+      "rsi_14": 45.04,
       "macd": -0.6113,
-      "macd_signal": -0.5421,
-      "macd_histogram": -0.0691,
-      "stochastic_rsi": 91.7,
-      "adx": 20.59,
-      "momentum_score": "strong"
+      "macd_signal": -0.5559,
+      "macd_histogram": -0.0553,
+      "stochastic_rsi": 38.04,
+      "adx": 25.0,
+      "momentum_score": "weak"
     },
     "volume": {
       "obv_trend": "up",
       "volume_trend": "below_avg"
     },
     "volatility": {
-      "historical_volatility_20": 49.44,
-      "historical_volatility_60": 38.44
+      "historical_volatility_20": 50.62,
+      "historical_volatility_60": 38.61
     },
     "price_structure": {
       "resistance": [
@@ -89,9 +89,9 @@
       "high_20d": 40.22,
       "high_30d": 40.64,
       "high_52w": 65.97,
-      "distance_to_resistance_pct": 2.64,
-      "distance_to_support_pct": 5.8,
-      "nearest_resistance": 35.43,
+      "distance_to_resistance_pct": NaN,
+      "distance_to_support_pct": NaN,
+      "nearest_resistance": 65.97,
       "nearest_support": 32.52
     }
   },
@@ -107,20 +107,20 @@
     "cash": 8368000000,
     "total_debt": 11125000192,
     "net_cash": -2757000192,
-    "forward_pe": 25.2,
-    "peg_ratio": 5.66,
-    "ev_ebitda": 11.04,
-    "price_to_sales": 1.12
+    "forward_pe": 24.67,
+    "peg_ratio": 5.72,
+    "ev_ebitda": 10.82,
+    "price_to_sales": 1.09
   },
   "options": {
-    "implied_volatility": 0.338,
-    "put_call_ratio": 0.79,
-    "call_volume": 14326,
-    "put_volume": 11262,
-    "call_open_interest": 256878,
-    "put_open_interest": 123946,
-    "expected_move": 3.34,
-    "expected_move_pct": 9.69,
+    "implied_volatility": 2.5023,
+    "put_call_ratio": 0.57,
+    "call_volume": 16914,
+    "put_volume": 9607,
+    "call_open_interest": 257429,
+    "put_open_interest": 123959,
+    "expected_move": 24.25,
+    "expected_move_pct": 71.74,
     "atm_straddle_price": null,
     "skew": "mild_call_skew",
     "gamma_exposure": "positive",
@@ -1001,32 +1001,32 @@
     "bearish_signals": 0
   },
   "market_regime": {
-    "sp500_trend": "bearish",
-    "sp500_price": 697.43,
-    "sp500_change_pct": -1.11,
-    "nasdaq_trend": "bearish",
-    "nasdaq_price": 631.8,
-    "nasdaq_change_pct": -1.37,
-    "vix": 24.61,
+    "sp500_trend": "neutral",
+    "sp500_price": NaN,
+    "sp500_change_pct": NaN,
+    "nasdaq_trend": "neutral",
+    "nasdaq_price": NaN,
+    "nasdaq_change_pct": NaN,
+    "vix": 25.4,
     "vix_trend": "rising",
-    "market_regime": "neutral",
-    "risk_level": "moderate",
+    "market_regime": "risk_off",
+    "risk_level": "high",
     "sector_leadership": [],
     "macro_events": [],
-    "breadth": "weak",
-    "macro_score": 20,
+    "breadth": "healthy",
+    "macro_score": 40,
     "regime_assessment": {
       "regime": "unfavorable",
       "confidence": 0.0,
-      "sp500_trend": "bearish",
-      "nasdaq_trend": "bearish",
-      "vix": 24.61,
-      "market_regime": "neutral"
+      "sp500_trend": "neutral",
+      "nasdaq_trend": "neutral",
+      "vix": 25.4,
+      "market_regime": "risk_off"
     }
   },
-  "decision": "AVOID",
-  "decision_rationale": "positive options flow",
+  "decision": "WAIT",
+  "decision_rationale": "mixed signals across analysis categories",
   "earnings_date": "2026-12-17",
-  "days_until_earnings": 2,
+  "days_until_earnings": 1,
   "earnings_time": "unknown"
 }
